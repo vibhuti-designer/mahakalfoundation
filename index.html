@@ -806,26 +806,32 @@ section.contact-s .cinfo .btn.wab:hover{background:#111;border-color:#111;color:
 .dwa{padding:14px}
 .btn.wab[href]{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px}
 </style><style>
-/* Footer refinement: wider left brand column, grouped right columns */
+/* Footer refinement: match reference design */
+footer{padding:72px 0 30px;background:#0a0a0a!important}
+footer .w{width:min(1200px,100% - 80px)}
 footer .fcontact{grid-template-columns:1.4fr .85fr 1.25fr;gap:34px;margin-bottom:56px;align-items:center}
 footer .fcontact a,footer .fcontact .fc{gap:24px;align-items:center}
 footer .fcontact .fct{gap:6px}
-footer .fgrid{grid-template-columns:1.85fr .65fr 1.4fr .75fr;column-gap:32px;row-gap:44px;align-items:start}
-footer .fbrand{padding-right:12px}
-footer .fbrand p{max-width:100%;font-size:14px;line-height:1.75;text-align:justify;text-justify:inter-word}
-footer .fgrid h3{position:relative;padding-bottom:14px;margin-bottom:24px}
-footer .fgrid h3::after{content:"";position:absolute;left:0;bottom:0;width:44px;height:3px;border-radius:3px;background:linear-gradient(90deg,#d90a05,#fc8c03)}
-footer .fcon a,footer .fcon .faddr{display:flex;gap:16px;margin-bottom:16px;align-items:flex-start}
-footer .fcon a{padding:2px 0}
+footer .fgrid{grid-template-columns:1.35fr .85fr 1.35fr 1.05fr;column-gap:56px;row-gap:44px;align-items:start}
+footer .fgrid>div:not(.fbrand){padding-top:26px}
+footer .fbrand img{width:168px;margin-bottom:40px}
+footer .fgrid>div:nth-child(2) a{font-size:16.5px;padding:11px 0}
+footer .fbrand{padding-right:0}
+footer .fbrand p{max-width:100%;font-size:16px;line-height:1.8;text-align:justify;text-justify:inter-word}
+footer .fgrid h3{position:relative;font-size:22px;padding-bottom:16px;margin-bottom:42px}
+footer .fgrid h3::after{content:"";position:absolute;left:0;bottom:0;width:50px;height:3px;border-radius:3px;background:linear-gradient(90deg,#d90a05,#fc8c03)}
+footer .fcon a,footer .fcon .faddr{display:flex;gap:16px;margin-bottom:26px;align-items:flex-start;line-height:1.7}
+footer .fcon a{padding:4px 0}
 footer .fcon svg{flex:0 0 18px;width:18px;height:18px}
 footer .fcon svg{margin-top:3px}
-footer .fcon{font-size:14px}footer .fcon span{overflow-wrap:anywhere}
-footer .social .sdesc{margin-bottom:18px}
-footer .social .sicons{flex-wrap:nowrap;gap:10px;align-items:center}
-footer .social .sicons button{width:44px;height:44px;flex:0 0 44px;padding:0;justify-content:center}
+footer .fcon{font-size:15px}footer .fcon span{overflow-wrap:anywhere}
+footer .social .sdesc{font-size:15.5px;line-height:1.7;margin-bottom:26px}
+footer .social .sicons{flex-wrap:nowrap;gap:16px;align-items:center}
+footer .social .sicons button{width:54px;height:54px;flex:0 0 54px;padding:0;justify-content:center}
+footer .social .sicons svg{width:24px;height:24px;flex:0 0 24px}
 footer .social .sicons button{background:linear-gradient(135deg,#d90a05,#fc8c03);border-color:transparent;color:#fff}
 footer .social .sicons .sic{height:44px;padding:0 14px;gap:8px;white-space:nowrap}
-@media(max-width:1000px){footer .fgrid{grid-template-columns:1fr 1fr;column-gap:44px}footer .fbrand{padding-right:0}}
+@media(max-width:1000px){footer .fgrid{grid-template-columns:1fr 1fr;column-gap:44px}footer .fgrid>div:not(.fbrand){padding-top:0}}
 @media(max-width:860px){footer .fcontact{grid-template-columns:1fr;gap:22px}footer .fcontact a.fc{border-right:0!important;padding-right:0!important}}
 @media(max-width:600px){footer .fgrid{grid-template-columns:1fr;gap:34px}}
 </style></head><body>
